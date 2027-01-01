@@ -1,0 +1,10 @@
+{
+	"required": true,
+	"package": "rdna.dual.client.mixin.sodium",
+	"plugin": "rdna.dual.client.sodium.SodiumOnly",
+	"compatibilityLevel": "JAVA_21",
+	"client": ["WithoutSodiumMixin", "CommandListMixin", "StagingMixins$Mapped", "StagingMixins$Fallback", "StagingMixins$Streamer", "StagingMixins$Quads",
+		"MultiDrawBatchMixin", "DefaultChunkRendererMixin", "ShaderChunkRendererMixin", "DefaultShaderInterfaceMixin", "GlProgramMixin",
+		"UniformMixins$I", "UniformMixins$B", "UniformMixins$F1", "UniformMixins$F2", "UniformMixins$F3", "UniformMixins$F4", "UniformMixins$M4"],
+	"injectors": { "defaultRequire": 1 }
+}

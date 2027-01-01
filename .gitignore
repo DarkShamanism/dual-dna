@@ -1,0 +1,22 @@
+# Gradle and build output
+.gradle/
+.kotlin/
+build/
+run/
+native/out/
+
+# AMD's libraries: too large for GitHub's web upload, see tools/get-amd-libraries.ps1
+src/client/resources/fsr/amd_fidelityfx_*.dll
+
+# Editors and system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs and recordings
+*.log
+*.hprof
+*.jfr
+__pycache__/

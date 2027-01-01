@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "dualrdna",
+	"version": "${version}",
+	"name": "DualRDNA",
+	"description": "Renders each Minecraft frame on two AMD Radeon cards at once. Developed by DarkShamanism for the Farglade Project.",
+	"authors": ["DarkShamanism"],
+	"license": "CC0-1.0",
+	"icon": "assets/dualrdna/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [{ "value": "rdna.dual.client.DualRDNAClient", "adapter": "kotlin" }]
+	},
+	"mixins": [{ "config": "dualrdna.client.mixins.json", "environment": "client" }, { "config": "dualrdna.sodium.mixins.json", "environment": "client" }, { "config": "dualrdna.iris.mixins.json", "environment": "client" }],
+	"accessWidener": "dualrdna.accesswidener",
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	}
+}

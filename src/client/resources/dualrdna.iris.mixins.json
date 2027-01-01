@@ -1,0 +1,10 @@
+{
+	"required": true,
+	"package": "rdna.dual.client.mixin.tap",
+	"plugin": "rdna.dual.client.tap.TapOnly",
+	"compatibilityLevel": "JAVA_21",
+	"client": ["TapMixin", "IrisMixins$Hand", "IrisMixins$Time", "IrisMixins$Matrices", "IrisMixins$Camera", "IrisMixins$Targets",
+		"RayMixins$Source", "RayMixins$Reload", "RayMixins$Pass", "RayMixins$Passes",
+		"HorizonsMixins$Swap", "HorizonsMixins$Past", "HorizonsMixins$Shift"],
+	"injectors": { "defaultRequire": 1 }
+}
